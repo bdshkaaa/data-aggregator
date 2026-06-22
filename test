@@ -1,0 +1,151 @@
+[ {
+  "id" : 1,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-11T16:24:38.115676+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.022411346435546875,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-11T13:15",
+      "interval" : 900,
+      "temperature_2m" : 20.6,
+      "wind_speed_10m" : 7.9
+    }
+  }
+}, {
+  "id" : 2,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-11T16:24:38.786437+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.054717063903808594,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-11T13:15",
+      "interval" : 900,
+      "temperature_2m" : 20.6,
+      "wind_speed_10m" : 7.9
+    }
+  }
+}, {
+  "id" : 3,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-11T16:24:43.783976+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.031232833862304688,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-11T13:15",
+      "interval" : 900,
+      "temperature_2m" : 20.6,
+      "wind_speed_10m" : 7.9
+    }
+  }
+}, {
+  "id" : 4,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-11T16:24:48.822367+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.04661083221435547,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-11T13:15",
+      "interval" : 900,
+      "temperature_2m" : 20.6,
+      "wind_speed_10m" : 7.9
+    }
+  }
+}, {
+  "id" : 5,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-11T16:24:53.825109+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.03409385681152344,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-11T13:15",
+      "interval" : 900,
+      "temperature_2m" : 20.6,
+      "wind_speed_10m" : 7.9
+    }
+  }
+}, {
+  "id" : 6,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-11T16:24:58.856218+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.046253204345703125,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-11T13:15",
+      "interval" : 900,
+      "temperature_2m" : 20.6,
+      "wind_speed_10m" : 7.9
+    }
+  }
+} ]

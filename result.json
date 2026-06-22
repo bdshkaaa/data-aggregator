@@ -1,0 +1,178 @@
+[ {
+  "id" : 1,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T13:11:50.819014+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.039577484130859375,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T10:00",
+      "interval" : 900,
+      "temperature_2m" : 16.0,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 2,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T13:11:50.863038+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72739,
+      "usd_market_cap" : 1.4568863936156003E12,
+      "usd_24h_change" : -1.353978951177222,
+      "eur" : 62434,
+      "eur_market_cap" : 1.2505548581197908E12,
+      "eur_24h_change" : -1.2523933914691994
+    },
+    "ethereum" : {
+      "usd" : 1984.65,
+      "usd_market_cap" : 2.3951533832645117E11,
+      "usd_24h_change" : -1.599521351539627,
+      "eur" : 1703.49,
+      "eur_market_cap" : 2.0559397853596744E11,
+      "eur_24h_change" : -1.4981886511147946
+    }
+  }
+}, {
+  "id" : 3,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T13:11:50.960806+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 4,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T13:11:59.439575+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72739,
+      "usd_market_cap" : 1.4568863936156003E12,
+      "usd_24h_change" : -1.353978951177222,
+      "eur" : 62434,
+      "eur_market_cap" : 1.2505548581197908E12,
+      "eur_24h_change" : -1.2523933914691994
+    },
+    "ethereum" : {
+      "usd" : 1984.65,
+      "usd_market_cap" : 2.3951533832645117E11,
+      "usd_24h_change" : -1.599521351539627,
+      "eur" : 1703.49,
+      "eur_market_cap" : 2.0559397853596744E11,
+      "eur_24h_change" : -1.4981886511147946
+    }
+  }
+}, {
+  "id" : 5,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T13:11:59.443193+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.028014183044433594,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T10:00",
+      "interval" : 900,
+      "temperature_2m" : 16.0,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 6,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T13:11:59.713558+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 7,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T13:12:09.468122+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.030159950256347656,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T10:00",
+      "interval" : 900,
+      "temperature_2m" : 16.0,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 8,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T13:12:09.473991+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72739,
+      "usd_market_cap" : 1.4568863936156003E12,
+      "usd_24h_change" : -1.353978951177222,
+      "eur" : 62434,
+      "eur_market_cap" : 1.2505548581197908E12,
+      "eur_24h_change" : -1.2523933914691994
+    },
+    "ethereum" : {
+      "usd" : 1984.65,
+      "usd_market_cap" : 2.3951533832645117E11,
+      "usd_24h_change" : -1.599521351539627,
+      "eur" : 1703.49,
+      "eur_market_cap" : 2.0559397853596744E11,
+      "eur_24h_change" : -1.4981886511147946
+    }
+  }
+}, {
+  "id" : 9,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T13:12:09.730798+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+} ]

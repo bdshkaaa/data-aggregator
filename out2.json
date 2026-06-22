@@ -1,0 +1,371 @@
+[ {
+  "id" : 1,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:50:44.932703+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.034689903259277344,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 2,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:50:45.161783+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 3,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:50:49.272926+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.03230571746826172,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 4,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:50:49.533851+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 5,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:50:54.290738+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.035643577575683594,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 6,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:50:54.557482+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 7,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:50:59.29903+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.06961822509765625,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 8,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:50:59.567028+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 9,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:51:04.315682+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.041961669921875,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 10,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:51:04.595707+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 11,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:51:09.329554+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.03695487976074219,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 12,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:51:09.604839+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 13,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:51:14.346609+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.04887580871582031,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 14,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:51:14.621014+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 15,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:51:19.353119+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.04482269287109375,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 16,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:51:19.704942+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 17,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:51:24.366329+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.03230571746826172,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 18,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:51:24.620484+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+}, {
+  "id" : 19,
+  "source" : "open_meteo",
+  "timestamp" : "2026-06-01T12:51:29.384536+03:00",
+  "data" : {
+    "latitude" : 59.9293,
+    "longitude" : 30.317093,
+    "generationtime_ms" : 0.03159046173095703,
+    "utc_offset_seconds" : 0,
+    "timezone" : "GMT",
+    "timezone_abbreviation" : "GMT",
+    "elevation" : 19.0,
+    "current_units" : {
+      "time" : "iso8601",
+      "interval" : "seconds",
+      "temperature_2m" : "°C",
+      "wind_speed_10m" : "km/h"
+    },
+    "current" : {
+      "time" : "2026-06-01T09:45",
+      "interval" : 900,
+      "temperature_2m" : 15.8,
+      "wind_speed_10m" : 11.5
+    }
+  }
+}, {
+  "id" : 20,
+  "source" : "exchangerate",
+  "timestamp" : "2026-06-01T12:51:29.639901+03:00",
+  "data" : {
+    "success" : false,
+    "error" : {
+      "code" : 101,
+      "type" : "missing_access_key",
+      "info" : "You have not supplied an API Access Key. [Required format: access_key=YOUR_ACCESS_KEY]"
+    }
+  }
+} ]

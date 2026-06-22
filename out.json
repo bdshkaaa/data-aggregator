@@ -1,0 +1,89 @@
+[ {
+  "id" : 1,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T12:44:01.850089+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72849,
+      "usd_market_cap" : 1.4602622053141008E12,
+      "usd_24h_change" : -1.3901105029705607,
+      "eur" : 62533,
+      "eur_market_cap" : 1.2534715538951604E12,
+      "eur_24h_change" : -1.2821219389420158
+    },
+    "ethereum" : {
+      "usd" : 1984.36,
+      "usd_market_cap" : 2.3957519894443048E11,
+      "usd_24h_change" : -1.9610368255957165,
+      "eur" : 1703.35,
+      "eur_market_cap" : 2.0564847587151187E11,
+      "eur_24h_change" : -1.8536734880435568
+    }
+  }
+}, {
+  "id" : 2,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T12:44:06.097302+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72849,
+      "usd_market_cap" : 1.4602622053141008E12,
+      "usd_24h_change" : -1.3901105029705607,
+      "eur" : 62533,
+      "eur_market_cap" : 1.2534715538951604E12,
+      "eur_24h_change" : -1.2821219389420158
+    },
+    "ethereum" : {
+      "usd" : 1984.36,
+      "usd_market_cap" : 2.3957519894443048E11,
+      "usd_24h_change" : -1.9610368255957165,
+      "eur" : 1703.35,
+      "eur_market_cap" : 2.0564847587151187E11,
+      "eur_24h_change" : -1.8536734880435568
+    }
+  }
+}, {
+  "id" : 3,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T12:44:11.113578+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72849,
+      "usd_market_cap" : 1.4602622053141008E12,
+      "usd_24h_change" : -1.3901105029705607,
+      "eur" : 62533,
+      "eur_market_cap" : 1.2534715538951604E12,
+      "eur_24h_change" : -1.2821219389420158
+    },
+    "ethereum" : {
+      "usd" : 1984.36,
+      "usd_market_cap" : 2.3957519894443048E11,
+      "usd_24h_change" : -1.9610368255957165,
+      "eur" : 1703.35,
+      "eur_market_cap" : 2.0564847587151187E11,
+      "eur_24h_change" : -1.8536734880435568
+    }
+  }
+}, {
+  "id" : 4,
+  "source" : "coingecko",
+  "timestamp" : "2026-06-01T12:44:16.127793+03:00",
+  "data" : {
+    "bitcoin" : {
+      "usd" : 72849,
+      "usd_market_cap" : 1.4602622053141008E12,
+      "usd_24h_change" : -1.3901105029705607,
+      "eur" : 62533,
+      "eur_market_cap" : 1.2534715538951604E12,
+      "eur_24h_change" : -1.2821219389420158
+    },
+    "ethereum" : {
+      "usd" : 1984.36,
+      "usd_market_cap" : 2.3957519894443048E11,
+      "usd_24h_change" : -1.9610368255957165,
+      "eur" : 1703.35,
+      "eur_market_cap" : 2.0564847587151187E11,
+      "eur_24h_change" : -1.8536734880435568
+    }
+  }
+} ]
